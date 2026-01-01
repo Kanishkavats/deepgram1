@@ -1,0 +1,22 @@
+{
+  "name": "ws-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node init && ts-node server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.7.5",
+    "@deepgram/sdk": "^3.2.4",
+    "openai": "^4.0.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.11.0"
+  }
+}
